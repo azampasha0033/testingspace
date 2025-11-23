@@ -3,7 +3,6 @@ import { useNavigate, Routes, Route, Navigate, useLocation } from 'react-router-
 import { Layout } from '@/components/Layout';
 import { Dashboard } from '@/components/Dashboard';
 import { EnhancedInboxWithFilters } from '@/components/EnhancedInboxWithFilters';
-import { CampaignBuilder } from '@/components/CampaignBuilder';
 import { TemplatesManager } from '@/components/TemplatesManager';
 import { AutomationBuilder } from '@/components/AutomationBuilder';
 import { Analytics } from '@/components/Analytics';
